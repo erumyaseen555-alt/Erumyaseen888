@@ -1,0 +1,6 @@
+{
+  "name": "JS School Archive",
+  "description": "Organized school management document and photo archive with dedicated folders and upload paths for Students, School Council, Teacher Data, Important Documents, and Building/Infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
